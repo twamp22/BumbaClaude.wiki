@@ -6,7 +6,7 @@ BumbaClaude is a standalone desktop dashboard that manages multi-agent Claude Co
 
 ## Quick Links
 
-- **[Download v0.1.0](https://github.com/twamp22/BumbaClaude/releases/latest)** -- Windows installer and portable zip
+- **[Download v0.1.1](https://github.com/twamp22/BumbaClaude/releases/latest)** -- Windows installer and portable zip
 - **[Installation](Installation)** -- Setup guide for desktop app and from-source development
 - **[User Guide](User-Guide)** -- How to use teams, agents, monitoring, and templates
 - **[Architecture](Architecture)** -- How BumbaClaude works under the hood
@@ -14,7 +14,7 @@ BumbaClaude is a standalone desktop dashboard that manages multi-agent Claude Co
 - **[Development](Development)** -- Contributing, building, and dev workflow
 - **[Changelog](Changelog)** -- Release history
 
-## What's in v0.1.0
+## What's in v0.1.1
 
 - Dashboard with team overview and quick stats
 - Team creation wizard with agent roles, model tiers, and governance rules
