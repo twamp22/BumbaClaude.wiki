@@ -26,6 +26,8 @@ Download the latest release from GitHub:
 
 Both require Node.js 24+ and Claude Code already installed.
 
+> **Windows SmartScreen:** On the first run, Windows may silently block the installer because it is unsigned. If nothing happens when you double-click the .exe, right-click it and select **"Run as administrator"**, or try running it a second time. Windows caches the security scan after the first attempt.
+
 ## Setup
 
 ### Installed version
